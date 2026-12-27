@@ -1,0 +1,49 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://example.org/page.html
+Subject: =?utf-8?Q?Saved=20=E2=80=94=20page?=
+Date: Sun, 27 Dec 2026 08:29:55 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u----"
+
+
+------MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u----
+Content-Type: text/html
+Content-ID: <frame-2FE406C10815EFF2246856661B428E25@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://example.org/page.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8"><title>Saved =E2=80=94 page</title><base href=3D"f=
+ile:///example/sub/sub/"></head><body><h1>Hi<=
+/h1><img src=3D"https://example.org/a%20b.png" al=
+t=3D"A"><img src=3D"https://example.org/sub/c.png=
+?x=3D1"><p>Text <a href=3D"https://example.org/su=
+b/x.html">rel</a></p><iframe src=3D"cid:frame-B6C90F217782ECBAB7873842B860E=
+C54@mhtml.blink"></iframe><div style=3D"background:url(../a%20b.png)">bg</d=
+iv></body></html>
+------MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://example.org/sub/c.png?x=1
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAAKElEQVR4nO3NsQ0AAAjAoP7/tJ6h
+Awk7Nd0Qi8VisVgsFovFYvHfeAGTAquNVwxuxAAAAABJRU5ErkJggg==
+
+------MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://example.org/a%20b.png
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAAKElEQVR4nO3NsQ0AAAjAoP7/tJ6h
+Awk7Nd0Qi8VisVgsFovFYvHfeAGTAquNVwxuxAAAAABJRU5ErkJggg==
+
+------MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u----
+Content-Type: text/html
+Content-ID: <frame-B6C90F217782ECBAB7873842B860EC54@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body><p>frame</p></body></html>
+------MultipartBoundary--yDEPq7GmYRn6cV6Cl6f2eDBGkxfKQjyUm4cFavLm1u------
