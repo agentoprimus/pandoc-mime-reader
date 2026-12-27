@@ -4,6 +4,7 @@
 
 ```
 pandoc -f mime.lua mail.eml -o mail.docx
+pandoc -f mime.lua mail.eml --pdf-engine=typst -o mail.pdf
 pandoc -f mime.lua page.mhtml -t markdown --extract-media=. -o page.md
 ```
 
@@ -30,6 +31,7 @@ More than 400 tests try to get around this (`tests/hostile.py`), and `tests/rand
 
 ## Limits
 
+- PDF needs pandoc 3.8.3 or newer with Typst: older versions stopped with an error in the tests. A damaged picture can also stop the PDF.
 - Not supported: Outlook's `.msg`, mailbox files with many messages, encrypted messages, Firefox's old MAFF format.
 - A saved web page is converted as it is, with its menus and footers. Content in frames, drawings (SVG) in the text and drop-down lists are left out, and links within the page become plain text.
 - Plain text loses its indentation and columns made of spaces.
@@ -38,9 +40,9 @@ More than 400 tests try to get around this (`tests/hostile.py`), and `tests/rand
 
 ## Tested with
 
-pandoc 3.0, 3.5, 3.8.2, 3.8.3 and 3.15, and the packages of Debian 13 and Ubuntu 24.04. Besides its own tests, it was compared with Python's email module on 123 messages from the test collections of [mail](https://github.com/mikel/mail) and [mail-parser](https://github.com/SpamScope/mail-parser). Web pages were saved with Chromium. PDF output was not tested, nor Windows or macOS, nor files saved by Word or Internet Explorer themselves (only copies of their structure).
+pandoc 3.0, 3.5, 3.8.2, 3.8.3 and 3.15, and the packages of Debian 13 and Ubuntu 24.04. Besides its own tests, it was compared with Python's email module on 123 messages from the test collections of [mail](https://github.com/mikel/mail) and [mail-parser](https://github.com/SpamScope/mail-parser). Web pages were saved with Chromium. PDF output was tested with [Typst](https://typst.app/) 0.15.1 (`--pdf-engine=typst`) and pandoc 3.8.3 and 3.15, not with LaTeX or other programs. Not tested: Windows, macOS, and files saved by Word or Internet Explorer themselves (only copies of their structure).
 
-`python3 tests/run.py [path of pandoc]`, `python3 tests/hostile.py [path of pandoc]` and `pandoc lua tests/random.lua` run the tests.
+`python3 tests/run.py [path of pandoc]`, `python3 tests/hostile.py [path of pandoc]` and `pandoc lua tests/random.lua` run the tests. `python3 tests/pdf.py [path of pandoc]` checks PDF output.
 
 ## About
 
