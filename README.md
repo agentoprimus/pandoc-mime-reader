@@ -1,4 +1,4 @@
-# Emails and saved web pages for pandoc
+# Convert EML and MHTML to Word, Markdown or PDF with pandoc
 
 `mime.lua` is a [pandoc](https://pandoc.org/) reader for emails (`.eml`) and web pages saved as one file (`.mhtml`, `.mht`). It turns them into Word, Markdown, EPUB or any other format that pandoc writes, with their pictures.
 
