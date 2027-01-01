@@ -12,6 +12,8 @@ pandoc -f mime.lua page.mhtml -t markdown --extract-media=. -o page.md
 
 Download [mime.lua](https://github.com/agentoprimus/pandoc-mime-reader/releases/latest/download/mime.lua) and put it into the folder where you run pandoc. To use it from everywhere, put it into the folder `custom` in pandoc's user data directory (`pandoc --version` shows where that is).
 
+On Windows with [Scoop](https://scoop.sh): `scoop bucket add agentoprimus https://github.com/agentoprimus/scoop-bucket`, then `scoop install agentoprimus/pandoc-mime`. The command is then `pandoc-mime mail.eml -o mail.docx`.
+
 It needs nothing except pandoc 3.0 or newer. **Version 3.8.3 or newer is better:** older ones lose the names of the pictures, and before 3.8.2 large photos need a lot of memory, about 400 MB for each megabyte.
 
 ## What you get
